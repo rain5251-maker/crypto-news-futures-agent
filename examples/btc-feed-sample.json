@@ -1,0 +1,644 @@
+{
+  "ticker": "BTC-USD",
+  "start_date": "2026-05-19",
+  "end_date": "2026-05-26",
+  "aliases": [
+    "btc",
+    "bitcoin"
+  ],
+  "total_score": 10.58,
+  "matched_score": 10.58,
+  "items": [
+    {
+      "source": "Decrypt",
+      "source_tier": "media",
+      "title": "Bitcoin, Ethereum ETFs Shed $112M as Hyperliquid Funds Extend 8-Day Win Streak",
+      "summary": "Hyperliquid ETFs posted an 8-day inflow streak as the network’s native token HYPE hit a new all-time high Sunday.",
+      "link": "https://decrypt.co/368988/bitcoin-ethereum-etfs-shed-112m-as-hyperliquid-funds-extend-8-day-win-streak",
+      "published_at": "2026-05-26T11:47:49",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "etf",
+        "institutional"
+      ],
+      "score": 2.76,
+      "dedupe_key": "6831793280d5bc3c"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Bitcoin chases range highs despite rising BTC exchange inflows: Is $80K next?",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iZWhpbmQtYml0Y29pbnMtMWstYm91bmNlLXByaWNlLmpwZw==.jpg\" alt=\"Bitcoin chases range highs despite rising BTC exchange inflows: Is $80K next?\" class=\"type:primaryImage\"></p><p>Bitcoin reclaimed $77,000 despite rising exchange supply and spot BTC ETF outflows. Will bulls push BTC to $80,000 this week? </p>",
+      "link": "https://cointelegraph.com/markets/bitcoin-retests-77k-despite-mounting-btc-supply-is-80k-possible-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-26T00:10:24",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "btc",
+        "bitcoin"
+      ],
+      "tags": [
+        "etf",
+        "institutional"
+      ],
+      "score": 2.76,
+      "dedupe_key": "ca737c26a00767e3"
+    },
+    {
+      "source": "Decrypt",
+      "source_tier": "media",
+      "title": "Nearly $500B in Bitcoin Is Exposed to Future Quantum Computing Attacks: Glassnode",
+      "summary": "Blockchain data firm Glassnode mapped the vulnerabilities embedded in Bitcoin’s existing supply, pointing to exchanges as a weak point.",
+      "link": "https://decrypt.co/368721/nearly-500b-bitcoin-exposed-future-quantum-computing-attacks-glassnode",
+      "published_at": "2026-05-21T23:00:04",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": -2.3,
+      "dedupe_key": "627e409cdfaed39e"
+    },
+    {
+      "source": "CoinDesk",
+      "source_tier": "media",
+      "title": "Bitcoin ETFs crushed by billions in outflows as Treasuries stifle interest-rate cut hopes",
+      "summary": "Your day-ahead look for May 26, 2026",
+      "link": "https://www.coindesk.com/daybook-us/2026/05/26/bitcoin-etfs-crushed-by-billions-in-outflows-as-treasuries-stifle-interest-rate-cut-hopes",
+      "published_at": "2026-05-26T11:20:16",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "etf"
+      ],
+      "score": 1.725,
+      "dedupe_key": "5dc34a5835e1c629"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Bitcoin in ‘high-risk zone’ as ETF outflows signal institutional exit: Swissblock",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1iaXRjb2luLWV0ZnMtbWF5LWhhdmUtbG9zdC10aGUtYmF0dGxlLWJ1dC1ub3QtdGhlLXdhcjEuanBn.jpg\" alt=\"Bitcoin in ‘high-risk zone’ as ETF outflows signal institutional exit: Swissblock\" class=\"type:primaryImage\"></p><p>This steady drip of ETF outflow continues to add to the supply side without a visible demand offset, said Glassnode. </p>",
+      "link": "https://cointelegraph.com/news/bitcoin-slides-into-high-risk-zone-as-etf-outflows-signal-institutional-exit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-26T05:11:04",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "etf"
+      ],
+      "score": 1.725,
+      "dedupe_key": "a05ef03c1cd2af0f"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Paper losses and scrapped ETFs. What Trump Media’s 2,650 BTC transfer really means",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaWphcGFuYmFzaWNrbm93bGVkZ2Vmb3JiZWdpbm5lcnNpbnN0b2NraW52ZXN0bWVudDIxLmpwZw==.jpg\" alt=\"Paper losses and scrapped ETFs. What Trump Media’s 2,650 BTC transfer really means\" class=\"type:primaryImage\"></p><p>Digital asset treasuries (DATs) and the broader practice of building corporate Bitcoin reserves became hugely popular in 2024 and 2025, thanks in large part to the success of Strategy, whose \"flywheel\" many tried to replicate.</p>",
+      "link": "https://cointelegraph.com/features/paper-losses-and-scrapped-etfs-what-trump-medias-2650-btc-transfer-really-means?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-25T13:24:54",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "btc",
+        "bitcoin"
+      ],
+      "tags": [
+        "etf"
+      ],
+      "score": 1.725,
+      "dedupe_key": "7bfcc121811ca718"
+    },
+    {
+      "source": "The Defiant",
+      "source_tier": "media",
+      "title": "Harvard Endowment Cuts Bitcoin ETF Holdings by 43%, Exits Ethereum Fund Entirely",
+      "summary": "Harvard Management Company slashed its BlackRock Bitcoin ETF position by roughly 43% in Q1 2026 and fully exited its Ethereum ETF stake, according to SEC filings.",
+      "link": "https://thedefiant.io/news/markets/harvard-endowment-cuts-bitcoin-ethereum-etf-holdings-djwmny",
+      "published_at": "2026-05-21T17:45:37",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "etf"
+      ],
+      "score": 1.725,
+      "dedupe_key": "8e41496ed98292cb"
+    },
+    {
+      "source": "Decrypt",
+      "source_tier": "media",
+      "title": "Morning Minute: Mark Cuban Sells His Bitcoin",
+      "summary": "The billionaire cited underperformance vs gold and broader disappointment with crypto's breakout apps (or lack thereof) as drivers.",
+      "link": "https://decrypt.co/368742/morning-minute-mark-cuban-sells-his-bitcoin",
+      "published_at": "2026-05-22T13:05:45",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "regulation"
+      ],
+      "score": -1.265,
+      "dedupe_key": "150e537f458a6e66"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Crypto funds bleed $1.47B as risk-off sentiment deepens",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS13aGF0LWFyZS1pbmZsb3dzLWFuZC1vdXRmbG93cy1vbi1jcnlwdG8tZXhjaGFuZ2VzLmpwZw==.jpg\" alt=\"Crypto funds bleed $1.47B as risk-off sentiment deepens\" class=\"type:primaryImage\"></p><p>Crypto ETPs logged $1.47 billion of outflows last week as Bitcoin funds led losses, while nine altcoin ETPs still attracted inflows of more than $1 million.</p>",
+      "link": "https://cointelegraph.com/news/crypto-etps-147-billion-outflows-risk-off-broadens-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-26T11:01:46",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "institutional"
+      ],
+      "score": 1.035,
+      "dedupe_key": "a4523620020de237"
+    },
+    {
+      "source": "Decrypt",
+      "source_tier": "media",
+      "title": "Bitcoin Dives Below $75K for First Time in a Month as Crypto Liquidations Near $1 Billion",
+      "summary": "Bitcoin touched its lowest price in a month overnight following an awful week for ETFs, which shed over $1.25 billion this week.",
+      "link": "https://decrypt.co/368912/bitcoin-drops-75k-crypto-liquidations-near-1-billion",
+      "published_at": "2026-05-23T16:22:30",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "etf",
+        "liquidation"
+      ],
+      "score": 0.69,
+      "dedupe_key": "f61495b264bdb5c9"
+    },
+    {
+      "source": "CoinDesk",
+      "source_tier": "media",
+      "title": "TeraWulf jumps 13% on AI data center expansion in Kentucky",
+      "summary": "The bitcoin miner turned HPC infrastructure developer unveiled plans for a new 1 gigawatt facility in Kentucky aimed at servicing AI workloads.",
+      "link": "https://www.coindesk.com/markets/2026/05/26/terawulf-jumps-13-on-ai-data-center-expansion-in-kentucky",
+      "published_at": "2026-05-26T14:48:36",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [],
+      "score": 0.0,
+      "dedupe_key": "031a1ac46d85eaed"
+    },
+    {
+      "source": "CoinDesk",
+      "source_tier": "media",
+      "title": "Live markets: bitcoin on sidelines as markets surge on Iran peace hopes",
+      "summary": "Oil prices and bond yields have opened the week sharply lower following President Trump's weekend announcement of an imminent Middle East agreement.",
+      "link": "https://www.coindesk.com/markets/2026/05/26/live-markets-bitcoin-on-sidelines-as-markets-surge-on-iran-peace-hopes",
+      "published_at": "2026-05-26T14:43:53",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [],
+      "score": 0.0,
+      "dedupe_key": "1316c95689ebe196"
+    }
+  ],
+  "ticker_items": [
+    {
+      "source": "Decrypt",
+      "source_tier": "media",
+      "title": "Bitcoin, Ethereum ETFs Shed $112M as Hyperliquid Funds Extend 8-Day Win Streak",
+      "summary": "Hyperliquid ETFs posted an 8-day inflow streak as the network’s native token HYPE hit a new all-time high Sunday.",
+      "link": "https://decrypt.co/368988/bitcoin-ethereum-etfs-shed-112m-as-hyperliquid-funds-extend-8-day-win-streak",
+      "published_at": "2026-05-26T11:47:49",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "etf",
+        "institutional"
+      ],
+      "score": 2.76,
+      "dedupe_key": "6831793280d5bc3c"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Bitcoin chases range highs despite rising BTC exchange inflows: Is $80K next?",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iZWhpbmQtYml0Y29pbnMtMWstYm91bmNlLXByaWNlLmpwZw==.jpg\" alt=\"Bitcoin chases range highs despite rising BTC exchange inflows: Is $80K next?\" class=\"type:primaryImage\"></p><p>Bitcoin reclaimed $77,000 despite rising exchange supply and spot BTC ETF outflows. Will bulls push BTC to $80,000 this week? </p>",
+      "link": "https://cointelegraph.com/markets/bitcoin-retests-77k-despite-mounting-btc-supply-is-80k-possible-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-26T00:10:24",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "btc",
+        "bitcoin"
+      ],
+      "tags": [
+        "etf",
+        "institutional"
+      ],
+      "score": 2.76,
+      "dedupe_key": "ca737c26a00767e3"
+    },
+    {
+      "source": "Decrypt",
+      "source_tier": "media",
+      "title": "Nearly $500B in Bitcoin Is Exposed to Future Quantum Computing Attacks: Glassnode",
+      "summary": "Blockchain data firm Glassnode mapped the vulnerabilities embedded in Bitcoin’s existing supply, pointing to exchanges as a weak point.",
+      "link": "https://decrypt.co/368721/nearly-500b-bitcoin-exposed-future-quantum-computing-attacks-glassnode",
+      "published_at": "2026-05-21T23:00:04",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "exploit"
+      ],
+      "score": -2.3,
+      "dedupe_key": "627e409cdfaed39e"
+    },
+    {
+      "source": "CoinDesk",
+      "source_tier": "media",
+      "title": "Bitcoin ETFs crushed by billions in outflows as Treasuries stifle interest-rate cut hopes",
+      "summary": "Your day-ahead look for May 26, 2026",
+      "link": "https://www.coindesk.com/daybook-us/2026/05/26/bitcoin-etfs-crushed-by-billions-in-outflows-as-treasuries-stifle-interest-rate-cut-hopes",
+      "published_at": "2026-05-26T11:20:16",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "etf"
+      ],
+      "score": 1.725,
+      "dedupe_key": "5dc34a5835e1c629"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Bitcoin in ‘high-risk zone’ as ETF outflows signal institutional exit: Swissblock",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1iaXRjb2luLWV0ZnMtbWF5LWhhdmUtbG9zdC10aGUtYmF0dGxlLWJ1dC1ub3QtdGhlLXdhcjEuanBn.jpg\" alt=\"Bitcoin in ‘high-risk zone’ as ETF outflows signal institutional exit: Swissblock\" class=\"type:primaryImage\"></p><p>This steady drip of ETF outflow continues to add to the supply side without a visible demand offset, said Glassnode. </p>",
+      "link": "https://cointelegraph.com/news/bitcoin-slides-into-high-risk-zone-as-etf-outflows-signal-institutional-exit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-26T05:11:04",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "etf"
+      ],
+      "score": 1.725,
+      "dedupe_key": "a05ef03c1cd2af0f"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Paper losses and scrapped ETFs. What Trump Media’s 2,650 BTC transfer really means",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaWphcGFuYmFzaWNrbm93bGVkZ2Vmb3JiZWdpbm5lcnNpbnN0b2NraW52ZXN0bWVudDIxLmpwZw==.jpg\" alt=\"Paper losses and scrapped ETFs. What Trump Media’s 2,650 BTC transfer really means\" class=\"type:primaryImage\"></p><p>Digital asset treasuries (DATs) and the broader practice of building corporate Bitcoin reserves became hugely popular in 2024 and 2025, thanks in large part to the success of Strategy, whose \"flywheel\" many tried to replicate.</p>",
+      "link": "https://cointelegraph.com/features/paper-losses-and-scrapped-etfs-what-trump-medias-2650-btc-transfer-really-means?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-25T13:24:54",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "btc",
+        "bitcoin"
+      ],
+      "tags": [
+        "etf"
+      ],
+      "score": 1.725,
+      "dedupe_key": "7bfcc121811ca718"
+    },
+    {
+      "source": "The Defiant",
+      "source_tier": "media",
+      "title": "Harvard Endowment Cuts Bitcoin ETF Holdings by 43%, Exits Ethereum Fund Entirely",
+      "summary": "Harvard Management Company slashed its BlackRock Bitcoin ETF position by roughly 43% in Q1 2026 and fully exited its Ethereum ETF stake, according to SEC filings.",
+      "link": "https://thedefiant.io/news/markets/harvard-endowment-cuts-bitcoin-ethereum-etf-holdings-djwmny",
+      "published_at": "2026-05-21T17:45:37",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "etf"
+      ],
+      "score": 1.725,
+      "dedupe_key": "8e41496ed98292cb"
+    },
+    {
+      "source": "Decrypt",
+      "source_tier": "media",
+      "title": "Morning Minute: Mark Cuban Sells His Bitcoin",
+      "summary": "The billionaire cited underperformance vs gold and broader disappointment with crypto's breakout apps (or lack thereof) as drivers.",
+      "link": "https://decrypt.co/368742/morning-minute-mark-cuban-sells-his-bitcoin",
+      "published_at": "2026-05-22T13:05:45",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "regulation"
+      ],
+      "score": -1.265,
+      "dedupe_key": "150e537f458a6e66"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Crypto funds bleed $1.47B as risk-off sentiment deepens",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS13aGF0LWFyZS1pbmZsb3dzLWFuZC1vdXRmbG93cy1vbi1jcnlwdG8tZXhjaGFuZ2VzLmpwZw==.jpg\" alt=\"Crypto funds bleed $1.47B as risk-off sentiment deepens\" class=\"type:primaryImage\"></p><p>Crypto ETPs logged $1.47 billion of outflows last week as Bitcoin funds led losses, while nine altcoin ETPs still attracted inflows of more than $1 million.</p>",
+      "link": "https://cointelegraph.com/news/crypto-etps-147-billion-outflows-risk-off-broadens-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-26T11:01:46",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "institutional"
+      ],
+      "score": 1.035,
+      "dedupe_key": "a4523620020de237"
+    },
+    {
+      "source": "Decrypt",
+      "source_tier": "media",
+      "title": "Bitcoin Dives Below $75K for First Time in a Month as Crypto Liquidations Near $1 Billion",
+      "summary": "Bitcoin touched its lowest price in a month overnight following an awful week for ETFs, which shed over $1.25 billion this week.",
+      "link": "https://decrypt.co/368912/bitcoin-drops-75k-crypto-liquidations-near-1-billion",
+      "published_at": "2026-05-23T16:22:30",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [
+        "etf",
+        "liquidation"
+      ],
+      "score": 0.69,
+      "dedupe_key": "f61495b264bdb5c9"
+    },
+    {
+      "source": "CoinDesk",
+      "source_tier": "media",
+      "title": "TeraWulf jumps 13% on AI data center expansion in Kentucky",
+      "summary": "The bitcoin miner turned HPC infrastructure developer unveiled plans for a new 1 gigawatt facility in Kentucky aimed at servicing AI workloads.",
+      "link": "https://www.coindesk.com/markets/2026/05/26/terawulf-jumps-13-on-ai-data-center-expansion-in-kentucky",
+      "published_at": "2026-05-26T14:48:36",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [],
+      "score": 0.0,
+      "dedupe_key": "031a1ac46d85eaed"
+    },
+    {
+      "source": "CoinDesk",
+      "source_tier": "media",
+      "title": "Live markets: bitcoin on sidelines as markets surge on Iran peace hopes",
+      "summary": "Oil prices and bond yields have opened the week sharply lower following President Trump's weekend announcement of an imminent Middle East agreement.",
+      "link": "https://www.coindesk.com/markets/2026/05/26/live-markets-bitcoin-on-sidelines-as-markets-surge-on-iran-peace-hopes",
+      "published_at": "2026-05-26T14:43:53",
+      "matched_ticker": true,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "tags": [],
+      "score": 0.0,
+      "dedupe_key": "1316c95689ebe196"
+    }
+  ],
+  "global_items": [
+    {
+      "source": "The Defiant",
+      "source_tier": "media",
+      "title": "Hyperliquid ETFs Surpass $69 Million in Net Inflows",
+      "summary": "Spot ETFs tracking Hyperliquid ($THYP and $BHYP) attracted over $16 million in flows yesterday, bringing cumulative net inflows to $69 million.",
+      "link": "https://thedefiant.io/news/markets/hyperliquid-etfs-surpass-69-million-net-inflows-yrbea4",
+      "published_at": "2026-05-22T17:03:59",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "etf",
+        "institutional"
+      ],
+      "score": 2.4,
+      "dedupe_key": "52b00699983465aa"
+    },
+    {
+      "source": "CoinDesk",
+      "source_tier": "media",
+      "title": "StablR freezes USDR and EURR after attacker mints $13.5 million in unbacked tokens",
+      "summary": "The breach, linked to a 1-of-3 multisig wallet weakness, allowed attackers to compromise a key and mint $13.5 million in unbacked tokens, netting them $2.8 million.",
+      "link": "https://www.coindesk.com/markets/2026/05/26/stablr-freezes-usdr-and-eurr-after-attacker-mints-usd13-5-million-in-unbacked-tokens",
+      "published_at": "2026-05-26T11:25:23",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "exploit"
+      ],
+      "score": -2.0,
+      "dedupe_key": "9f8edaa6dbb970ef"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Scammers make $400K through fake Uniswap ads on Google",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1jb2luYmFzZS1kYXRhLWJyZWFjaC0yMDI1LXdoYXQtd2FzLXN0b2xlbi1hbmQtd2hhdC15b3UtbmVlZC10by1rbm93LTEuanBn.jpg\" alt=\"Scammers make $400K through fake Uniswap ads on Google\" class=\"type:primaryImage\"></p><p>A blockchain analyst has warned that malicious phishing advertisements impersonating Uniswap have appeared on Google Search, which has netted attackers at least $400,000.</p>",
+      "link": "https://cointelegraph.com/news/scammers-make-400k-through-fake-uniswap-ads-on-google?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-26T06:41:30",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "exploit"
+      ],
+      "score": -2.0,
+      "dedupe_key": "32cf256bd62bd601"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Kelp DAO says rsETH restored 5 weeks after $293M protocol hack",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ub3QtYWxsLWludmVzdG1lbnRzLWxvc2UtdmFsdWUtZXF1YWxseS1hLXJlY292ZXJ5LXBlcmlvZC1mb3ItZGlnaXRhbC1hc3NldHMtMi5qcGc=.jpg\" alt=\"Kelp DAO says rsETH restored 5 weeks after $293M protocol hack \" class=\"type:primaryImage\"></p><p>Kelp DAO says that sETH mints, redemptions and rewards operations have been running smoothly since it opened withdrawals for the token earlier this month.</p>",
+      "link": "https://cointelegraph.com/news/kelpdao-says-rseth-restored-5-weeks-after-protocol-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-26T03:14:03",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "exploit"
+      ],
+      "score": -2.0,
+      "dedupe_key": "ebf88a684928cd35"
+    },
+    {
+      "source": "Decrypt",
+      "source_tier": "media",
+      "title": "Famed iPhone, Sony Hacker Says AI Coding Agents Are a Disaster Waiting to Happen",
+      "summary": "George Hotz spent six months testing agents on real projects and came away convinced they're creating an avalanche of undetectable slop—and that large organizations won't realize it until it's too late.",
+      "link": "https://decrypt.co/368964/george-hotz-vibe-coding-ai-slop-warning",
+      "published_at": "2026-05-25T19:06:04",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "exploit"
+      ],
+      "score": -2.0,
+      "dedupe_key": "558312ea96792269"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Squid and Safe Labs say third-party module behind $3.2M exploit",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ldGgtcHJvdG90eXBlLXplcm8tcHJvb2YtbW9kZWxzLXdoYXQtaGFzLWV5LWNvdWxkLWRvLXRoYXQtZXRoLWNvdWxkLW5vdC5qcGc=.jpg\" alt=\"Squid and Safe Labs say third-party module behind $3.2M exploit\" class=\"type:primaryImage\"></p><p>A third-party module drained about $3 million from Safe wallets, with Squid attributing the incident to an external Safe module, saying its core systems were unaffected.</p>",
+      "link": "https://cointelegraph.com/news/squid-safe-labs-third-party-module-3-2-million-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-25T15:26:20",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "exploit"
+      ],
+      "score": -2.0,
+      "dedupe_key": "57ca4b3331a7bebb"
+    },
+    {
+      "source": "The Defiant",
+      "source_tier": "media",
+      "title": "StablR Stablecoins Exploited, EURR and USDR Depeg After Minting Key Compromise",
+      "summary": "Estimates of losses range from $2.8 million to $10 million.",
+      "link": "https://thedefiant.io/news/hacks/stablr-stablecoins-exploited-eurr-and-usdr-depeg-after-minting-key-compromise",
+      "published_at": "2026-05-24T13:13:08",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "exploit"
+      ],
+      "score": -2.0,
+      "dedupe_key": "5155440612826816"
+    },
+    {
+      "source": "Decrypt",
+      "source_tier": "media",
+      "title": "Polymarket Hit By ‘Internal Top-Up’ Wallet Exploit, $700K Drained",
+      "summary": "User funds remain safe after the incident, the prediction market platform said, with contracts and core infrastructure unaffected.",
+      "link": "https://decrypt.co/368740/polymarket-hit-by-internal-top-up-wallet-exploit-700k-drained",
+      "published_at": "2026-05-22T12:23:22",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "exploit"
+      ],
+      "score": -2.0,
+      "dedupe_key": "20d0db3de180611f"
+    },
+    {
+      "source": "The Defiant",
+      "source_tier": "media",
+      "title": "LayerZero's Incident Report Says Kelp Downgraded From 2-of-2 to 1-of-1 DVN Before $292M Exploit",
+      "summary": "Detailed May 18 post-mortem traces a six-week breach to DPRK group TraderTraitor and locks in a new 3-of-3 DVN protocol default. Kelp says LayerZero approved the configuration and has migrated rsETH bridging to Chainlink.",
+      "link": "https://thedefiant.io/news/hacks/layerzero-s-incident-report-says-kelp-downgraded-from-2-of-2-to-1-of-1-before-usd292m-exploit",
+      "published_at": "2026-05-20T14:29:56",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "exploit"
+      ],
+      "score": -2.0,
+      "dedupe_key": "85d6177f5638da86"
+    },
+    {
+      "source": "The Defiant",
+      "source_tier": "media",
+      "title": "Ethereum Foundation's Kohaku Initiative Launches SDK for Wallet-Level Privacy Integration",
+      "summary": "The Ethereum Foundation's Kohaku Initiative released an SDK enabling seamless integration of shielded pool protocols like Railgun, Tornado Cash, and Privacy Pools directly into wallet interfaces, with 4337 relaying now operational.",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-foundation-kohaku-sdk-privacy-wallet-integration-bb4t52",
+      "published_at": "2026-05-25T22:24:55",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "partnership",
+        "mainnet"
+      ],
+      "score": 1.8,
+      "dedupe_key": "2a84d8a577b4ac3b"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Coinbase CEO’s finance wishlist mirrors company’s product roadmap",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS13aG8taXMtYnJpYW4tYXJtc3Ryb25nLXByb2ZpbGUtYW5kLWJpb2dyYXBoeS0xLmpwZw==.jpg\" alt=\"Coinbase CEO’s finance wishlist mirrors company’s product roadmap\" class=\"type:primaryImage\"></p><p>Brian Armstrong's wishlist for upgrading global finance aligns with the exchange's push into stocks, prediction markets and stablecoin payments, though some priorities remain aspirational.</p>",
+      "link": "https://cointelegraph.com/news/coinbase-ceo-finance-wishlist-mirrors-companys-product-roadmap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-25T14:28:12",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "listing"
+      ],
+      "score": 1.6,
+      "dedupe_key": "5238e60d306a1740"
+    },
+    {
+      "source": "Cointelegraph",
+      "source_tier": "media",
+      "title": "Ethereum treasury firms lean on staking as ETF pressure builds: Report",
+      "summary": "<p style=\"float:right; margin:0 0 10px 15px; width:240px;\"><img src=\"https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9zdGFrZWQtZXRoZXJldW0taGl0cy1ldGgtaGlnaC5qcGc=.jpg\" alt=\"Ethereum treasury firms lean on staking as ETF pressure builds: Report\" class=\"type:primaryImage\"></p><p>Everstake said staking made up 60% of disclosed revenue among six Ethereum treasury firms, while loss-making companies posted $1.41 billion in losses.</p>",
+      "link": "https://cointelegraph.com/news/eth-treasury-firms-staking-revenue-etfs-dat-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-05-26T14:00:00",
+      "matched_ticker": false,
+      "matched_keywords": [],
+      "tags": [
+        "etf"
+      ],
+      "score": 1.5,
+      "dedupe_key": "8b22b040edb234b4"
+    }
+  ],
+  "tag_counts": {
+    "etf": 7,
+    "institutional": 3,
+    "exploit": 1,
+    "regulation": 1,
+    "liquidation": 1
+  },
+  "source_counts": {
+    "Decrypt": 4,
+    "Cointelegraph": 4,
+    "CoinDesk": 3,
+    "The Defiant": 1
+  },
+  "source_whitelist": [
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "tier": "media"
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/rss",
+      "tier": "media"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed",
+      "tier": "media"
+    },
+    {
+      "name": "The Defiant",
+      "url": "https://thedefiant.io/feed",
+      "tier": "media"
+    }
+  ]
+}

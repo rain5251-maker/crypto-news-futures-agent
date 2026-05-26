@@ -1,0 +1,78 @@
+{
+  "provider": "qwen",
+  "backend_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "quick_model": "qwen-flash",
+  "deep_model": "qwen-plus",
+  "research_depth": 1,
+  "output_language": "Chinese",
+  "analysts": ["market", "news", "fundamentals"],
+  "crypto_analysts": ["market", "social", "news"],
+  "output_dir": "./workspace_results",
+  "watchlists": {
+    "us_core": ["SPY", "QQQ", "NVDA", "AAPL", "MSFT"],
+    "crypto_core": ["BTC-USD", "ETH-USD", "SOL-USD"]
+  },
+  "binance": {
+    "network": "testnet",
+    "quote_asset": "USDT",
+    "buy_fraction": 0.9,
+    "max_order_usdt": 10.0,
+    "stop_loss_pct": 0.02,
+    "take_profit_pct": 0.04,
+    "max_hold_hours": 24,
+    "mainnet_base_url": "https://api.binance.com",
+    "testnet_base_url": "https://testnet.binance.vision"
+  },
+  "binance_futures": {
+    "network": "testnet",
+    "quote_asset": "USDT",
+    "margin_fraction": 0.98,
+    "max_margin_usdt": 750.0,
+    "leverage": 15,
+    "margin_type": "ISOLATED",
+    "stop_loss_pct": 0.012,
+    "take_profit_pct": 0.03,
+    "max_hold_hours": 6,
+    "allow_same_cycle_flip": true,
+    "signal_weights": {
+      "BUY": 1.0,
+      "OVERWEIGHT": 0.8,
+      "SELL": 1.0,
+      "UNDERWEIGHT": 0.8
+    },
+    "mainnet_base_url": "https://fapi.binance.com",
+    "testnet_base_url": "https://testnet.binancefuture.com"
+  },
+  "aihf": {
+    "history_lookback_days": 21,
+    "news_lookback_days": 7,
+    "crypto_signal_interval": "15m",
+    "buy_threshold": 0.42,
+    "overweight_threshold": 0.08,
+    "sell_threshold": -0.42,
+    "underweight_threshold": -0.08,
+    "committee_weights": {
+      "technical_analyst": 0.22,
+      "sentiment_analyst": 0.14,
+      "macro_analyst": 0.12,
+      "stanley_druckenmiller": 0.16,
+      "cathie_wood": 0.1,
+      "michael_burry": 0.1,
+      "nassim_taleb": 0.1,
+      "portfolio_manager": 0.06
+    }
+  },
+  "crypto_news_feed": {
+    "sources": [
+      { "name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/", "tier": "media" },
+      { "name": "Cointelegraph", "url": "https://cointelegraph.com/rss", "tier": "media" },
+      { "name": "Decrypt", "url": "https://decrypt.co/feed", "tier": "media" },
+      { "name": "The Defiant", "url": "https://thedefiant.io/feed", "tier": "media" }
+    ],
+    "ticker_aliases": {
+      "BTC-USD": ["btc", "bitcoin"],
+      "ETH-USD": ["eth", "ethereum", "ether"],
+      "SOL-USD": ["sol", "solana"]
+    }
+  }
+}
